@@ -1,0 +1,34 @@
+# Core dependencies for LMC Hospital Chatbot
+# Hugging Face transformers and sentence transformers for embeddings
+sentence-transformers==2.2.2
+transformers==4.35.2
+torch==2.1.0
+
+# Vector database - FAISS for CPU
+faiss-cpu==1.7.4
+
+# Alternative: ChromaDB (commented out, can be used instead of FAISS)
+# chromadb==0.4.18
+
+# Utilities
+numpy==1.24.3
+pandas==2.0.3
+
+# Web interface
+gradio==4.19.0
+
+# Enhanced features (optional but recommended)
+# For spell correction
+# pyspellchecker==0.8.1
+
+# For translation (choose one):
+# Option 1: Google Translate API (requires API key)
+# googletrans==4.0.0rc1
+
+# Option 2: Hugging Face translation models (recommended for production)
+# transformers[torch]>=4.35.0  # Already included above
+# sentencepiece>=0.1.99
+
+# For loading JSON data
+# (json is built-in, but keeping for reference)
+

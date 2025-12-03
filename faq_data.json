@@ -1,0 +1,65 @@
+{
+  "faqs": [
+    {
+      "question": "What are the hospital visiting hours?",
+      "answer": "Our visiting hours are from 10:00 AM to 8:00 PM on weekdays and 11:00 AM to 7:00 PM on weekends. Emergency cases are accepted 24/7."
+    },
+    {
+      "question": "How can I book an appointment?",
+      "answer": "You can book an appointment by calling our reception at +1-234-567-8900, visiting our website, or using our mobile app. Walk-in appointments are also available subject to doctor availability."
+    },
+    {
+      "question": "What departments are available?",
+      "answer": "Life Care Medical Hospital has the following departments: Cardiology, Neurology, Orthopedics, Pediatrics, Gynecology, General Surgery, Emergency Medicine, Radiology, Pathology, and Internal Medicine."
+    },
+    {
+      "question": "Do you have emergency services?",
+      "answer": "Yes, our Emergency Department operates 24/7. We have a dedicated team of emergency physicians and nurses ready to handle all types of medical emergencies."
+    },
+    {
+      "question": "What are the parking facilities?",
+      "answer": "We have a multi-level parking garage with 500+ spaces. Parking is free for patients and visitors. Valet parking service is also available at the main entrance."
+    },
+    {
+      "question": "How do I find a specific doctor?",
+      "answer": "You can search for doctors by name, specialty, or department on our website. You can also call our doctor referral line at +1-234-567-8901 for assistance."
+    },
+    {
+      "question": "What insurance plans do you accept?",
+      "answer": "We accept most major insurance plans including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare. Please contact our billing department at +1-234-567-8902 to verify your specific plan."
+    },
+    {
+      "question": "Can I get my lab results online?",
+      "answer": "Yes, you can access your lab results, medical records, and test reports through our patient portal. Register at www.lmchospital.com/portal or contact our IT support for assistance."
+    },
+    {
+      "question": "What is the hospital's address?",
+      "answer": "Life Care Medical Hospital is located at 123 Medical Center Drive, Healthcare City, State 12345. We are easily accessible by public transport and have multiple bus stops nearby."
+    },
+    {
+      "question": "Do you provide telemedicine services?",
+      "answer": "Yes, we offer telemedicine consultations for follow-up visits and non-emergency consultations. You can schedule a virtual appointment through our website or mobile app."
+    },
+    {
+      "question": "What are the pharmacy hours?",
+      "answer": "Our in-house pharmacy is open Monday to Friday from 8:00 AM to 9:00 PM, and Saturday to Sunday from 9:00 AM to 6:00 PM. Prescription refills can also be ordered online."
+    },
+    {
+      "question": "How can I contact the billing department?",
+      "answer": "You can reach our billing department at +1-234-567-8902 or email billing@lmchospital.com. Office hours are Monday to Friday, 9:00 AM to 5:00 PM."
+    },
+    {
+      "question": "Do you have a cafeteria?",
+      "answer": "Yes, we have a full-service cafeteria on the ground floor serving breakfast, lunch, and dinner. We also have a coffee shop and vending machines throughout the hospital."
+    },
+    {
+      "question": "What should I bring for admission?",
+      "answer": "Please bring a valid ID, insurance card, list of current medications, medical history documents, and any relevant test reports. Comfortable clothing and personal items are also recommended."
+    },
+    {
+      "question": "Are there accommodations for family members?",
+      "answer": "Yes, we have family waiting areas and some rooms have sleeper chairs. For extended stays, we can provide information about nearby hotels that offer special rates for hospital visitors."
+    }
+  ]
+}
+
